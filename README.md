@@ -152,3 +152,7 @@ docs/lab/          bản lab dạng web
 ## Ghi công
 
 Ba ca có thật: Mars Climate Orbiter (NASA, 1999), London Whale (JPMorgan, 2012), Robodebt (Úc, 2016–2020); nguồn ghi trong từng tệp ở [`docs/ho-so-ca/`](docs/ho-so-ca/). Trích luật từ văn bản chính thức (xem handout 08, 09). VinUniversity · AI20K · Track 5.
+
+## Góp ý sau buổi lab
+
+Sau buổi lab, bạn có thể chia sẻ phần hướng dẫn còn khó hiểu và đề xuất cải thiện qua [form góp ý K5](https://docs.google.com/forms/d/e/1FAIpQLSd8Mh7YkGEn-hnaePgbli4KqJ8-rkzCrFOIjr3YyCcrDs1UHA/viewform). Chọn mục theo hướng dẫn của Lab Coach vì form dùng chung cho nhiều lớp.
