@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 01
 
-- **Tên nhóm**
-- **Lớp**
-- **Ca được giao**
+- **Tên nhóm:** HD
+- **Lớp** L3 - Track 5
+- **Ca được giao:** Robodebt
 
 ## Thành viên và phân công
 
@@ -10,8 +10,8 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Nguyễn Văn Hùng | 2A202603816 | Trưởng nhóm, Steward dữ liệu | Timeline, câu 1–5 và thẻ 1 của `REPORT.md`; `cam-ket-nhom.md`; cột doanh thu theo kênh của `ban-do-vai-tro.md` |
+| 2 | Phạm Duy Đức | 2A202603611 | Quyền riêng tư, rủi ro AI, trình bày | Câu 6–7 và thẻ 2–3 của `REPORT.md`; cột dữ liệu chuyến đi của `ban-do-vai-tro.md`; trình bày |
 
 ## INDIVIDUAL
 
