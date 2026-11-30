@@ -109,6 +109,16 @@ Lab chấm theo nhóm, **100 điểm**: quyết định bị thiếu 20 · bằn
 
 ## Nộp bài
 
+### Tên repo nhóm
+
+Trưởng nhóm tạo một repo cho cả nhóm theo mẫu `K5-L3-Track5-DAY01-TenNhom-DataGovernance`.
+
+Thay `TenNhom` bằng tên nhóm viết liền, không dấu, không khoảng trắng. Ví dụ `K5-L3-Track5-DAY01-NhomSaoMai-DataGovernance`. [Quy ước chung về repo lab và bài nộp](https://docs.google.com/document/d/1B8_fm3z2rF3puF3ehDucY5ZThoDqWEu2QV7tPaaq13g/edit).
+
+Điền [`TEAM.md`](TEAM.md) ở gốc repo nhóm với họ tên, MSSV, vai trò và phần việc của từng thành viên. Mỗi bạn tự ghi phần đóng góp và điều đã học trong mục `INDIVIDUAL`.
+
+### Tệp cần nộp
+
 Mỗi nhóm tạo thư mục `capstone/<ten-nhom>/` (trong repo nhóm hoặc nơi giảng viên chỉ định):
 
 ```text
